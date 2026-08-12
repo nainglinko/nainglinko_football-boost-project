@@ -727,7 +727,6 @@ font-size:38px;
   background-color: #15203c;
 }
 
-/* Gradient Send Button (မူရင်းပုံထဲကလို အပြာရောင် Gradient လေး) */
 .btn-send-gradient {
   background: linear-gradient(90deg, #38bdf8, #0ea5e9);
   color: #050a18;
@@ -802,7 +801,7 @@ font-size:38px;
 }
 
 .studio-container-box {
-  background-color: #0f172a; /* Dark box container background */
+  background-color: #0f172a; 
   border: 1px solid rgba(255, 255, 255, 0.05);
   border-radius: 20px;
   display: grid;
@@ -941,8 +940,8 @@ font-size:38px;
 .form-group input:-webkit-autofill:hover, 
 .form-group input:-webkit-autofill:focus,
 .form-group input:-webkit-autofill:active {
-  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important; /* Forces background to stay white */
-  -webkit-text-fill-color: #111111 !important;              /* Keeps text dark and readable */
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important; 
+  -webkit-text-fill-color: #111111 !important;              
   transition: background-color 5000s ease-in-out 0s;
 }
 
@@ -1260,15 +1259,15 @@ select option{
    State/Region Focus Color Fix
    ========================================== */
 
-/* Dropdown ကို Cursor ထောက်လိုက်ရင် (Focus ဖြစ်ရင်) ပေါ်လာတဲ့ Outline အပြာရောင် သို့မဟုတ် အမည်းရောင် ပျောက်အောင် လုပ်ခြင်း */
+
 .form-group select:focus {
   outline: none !important;
-  border-color: #ddd !important; /* ပုံမှန် Border အရောင်အတိုင်းပဲ ငြိမ်နေအောင် ထားတာပါ */
-  box-shadow: none !important;    /* အနောက်က Shadow လုံးဝ မထွက်အောင် ဖျောက်ထားတာပါ */
-  background-color: #ffffff !important; /* နောက်ခံ အဖြူရောင်ပဲ ဖြစ်နေစေရပါမယ် */
+  border-color: #ddd !important;
+  box-shadow: none !important;  
+  background-color: #ffffff !important; 
 }
 
-/* Option List တွေကို နှိပ်လိုက်တဲ့အခါ Browser အလိုက် background ကွဲမထွက်အောင် ကာကွယ်ခြင်း */
+
 .form-group select option:hover,
 .form-group select option:focus,
 .form-group select option:active {
@@ -1355,9 +1354,9 @@ select option{
   letter-spacing: 1.5px;
   border-radius: 4px;
   
-  /* ဒါလေး ၂ ခု ထည့်ပေးပါ */
-  z-index: 10;                /* ပုံရဲ့အပေါ်မှာ ပေါ်နေအောင် Layer မြှင့်တင်ခြင်း */
-  pointer-events: none;       /* မတော်တဆ Badge ကိုသွားနှိပ်မိရင်လည်း ပုံကိုထိခိုက်မှုမရှိအောင် ကာကွယ်ခြင်း */
+ 
+  z-index: 10;               
+  pointer-events: none;       
 }
 
 .preorder-img {
@@ -1367,10 +1366,7 @@ select option{
   object-fit: contain;
   filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.08));
   transition: transform 0.4s ease;
-  
-  /* ဒါလေး ၁ ခု ထည့်ပေးပါ */
-  z-index: 1;                 /* ပုံကို အောက်အလွှာမှာပဲ နေခိုင်းခြင်း */
-}
+  z-index: 1;               
 
 /* Right Detail Column Typography Elements */
 .preorder-details h1 {
